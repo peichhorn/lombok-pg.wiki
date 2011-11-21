@@ -7,12 +7,12 @@
 Encapsulates a method that does not return a value, so its signature looks like this: 
 
 ```
-public void methodName(T1 t1, T2 t2, &amp;hellip;, Tn tn) 
+public void methodName(T1 t1, T2 t2, ..., Tn tn) 
 ```
 
 By default `@Action` uses `lombok.Actions` as template class. This means you need some lombok-pg classes at runtime. These runtime dependencies are located in lombok-pgs runtime artefact called `lombok-pg-runtime.jar`.
- As a benefit of using `lombok.Actions` you get type information for free, which is accessible via getter methods such as: `Class&lt;?&gt; getParameterType1() &amp;hellip; Class&lt;?&gt; getParameterTypeN()` on the action objects.
- If you want to avoid having a runtime dependency to lombok-pg or just want to define you own template, use `@Action(template=MyActionTemplate.class)` and make sure that MyActionTemplate satisfies the following conditions:
+As a benefit of using `lombok.Actions` you get type information for free, which is accessible via getter methods such as: `Class<?> getParameterType1() ... Class<?> getParameterTypeN()` on the action objects.
+If you want to avoid having a runtime dependency to lombok-pg or just want to define you own template, use `@Action(template=MyActionTemplate.class)` and make sure that MyActionTemplate satisfies the following conditions:
 
 * The template class and any accessible (meaning public static) inner class qualifies as a possible template if they are abstract classes or interfaces that have only one abstract public method.
 * The type arguments of the abstract method have to match the type arguments of the surrounding type.
