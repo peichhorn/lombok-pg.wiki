@@ -61,7 +61,7 @@ class EnumIdExample {
       if ($CODE_LOOKUP.containsKey(code)) {
         return $CODE_LOOKUP.get(code);
       }
-      throw new java.lang.IllegalArgumentException(java.lang.String.format("Enumeration \'Status\' has no value \'%s\'", code));
+      throw new java.lang.IllegalArgumentException(java.lang.String.format("Enumeration 'Status' has no value '%s'", code));
     }
   }
 }
