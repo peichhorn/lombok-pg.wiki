@@ -14,12 +14,12 @@ This annotation allows you to use [extension methods](http://en.wikipedia.org/wi
 import lombok.ExtensionMethod;
 import java.util.Arrays;
 
-@ExtensionMethod({Arrays.class, ExtensionMethodExample.Objects.class})
+@ExtensionMethod({Arrays.class, Objects.class})
 class ExtensionMethodExample {
 
   private void nullCoalescing() {
     String name = null;
-    String value = name.orElse("John Doe");
+    String value = name.orElse(&quot;John Doe&quot;);
   }
 
   private void arrayExtension() {
@@ -28,20 +28,20 @@ class ExtensionMethodExample {
   }
   
   private boolean customExtension(String s) {
-    return s.isOneOf("foo", "bar");
+    return s.isOneOf(&quot;foo&quot;, &quot;bar&quot;);
   }
-  
-  static class Objects {
-    public static boolean isOneOf(Object object, Object... possibleValues) {
-      if (possibleValues != null) for (Object possibleValue : possibleValues) {
-        if (object.equals(possibleValue)) return true;
-      }
-      return false;
-    }
+}  
 
-    public static T orElse(final T value, final T elseValue) {
-      return value != null ? value : elseValue;
+class Objects {
+  public static boolean isOneOf(Object object, Object... possibleValues) {
+    if (possibleValues != null) for (Object possibleValue : possibleValues) {
+      if (object.equals(possibleValue)) return true;
     }
+    return false;
+  }
+
+  public static T orElse(final T value, final T elseValue) {
+    return value != null ? value : elseValue;
   }
 }
 ```
@@ -55,7 +55,7 @@ class ExtensionMethodExample {
 
   private void nullCoalescing() {
     String name = null;
-    String value = ExtensionMethodExample.Objects.orElse(name, "John Doe");
+    String value = ExtensionMethodExample.Objects.orElse(name, &quot;John Doe&quot;);
   }
 
   private void arrayExtension() {
@@ -64,20 +64,11 @@ class ExtensionMethodExample {
   }
   
   private boolean customExtension(String s) {
-    return ExtensionMethodExample.Objects.isOneOf(s, "foo", "bar");
+    return ExtensionMethodExample.Objects.isOneOf(s, &quot;foo&quot;, &quot;bar&quot;);
   }
-  
-  static class Objects {
-    public static boolean isOneOf(Object object, Object... possibleValues) {
-      if (possibleValues != null) for (Object possibleValue : possibleValues) {
-        if (object.equals(possibleValue)) return true;
-      }
-      return false;
-    }
+}
 
-    public static T orElse(final T value, final T elseValue) {
-      return value != null ? value : elseValue;
-    }
-  }
+class Objects {
+  // not changed
 }
 ```
