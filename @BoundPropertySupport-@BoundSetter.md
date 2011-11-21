@@ -26,7 +26,7 @@ class BoundPropertySupportExample {
 ### Vanilla Java
 
 ```
-class BoundPropertySupportPlain {
+class BoundPropertySupportExample {
   private final java.beans.PropertyChangeSupport propertySupport = new java.beans.PropertyChangeSupport(this);
 
   public static final java.lang.String PROP_I = new java.lang.String("i");
