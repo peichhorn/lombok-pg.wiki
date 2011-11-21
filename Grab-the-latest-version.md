@@ -10,8 +10,9 @@
 </dependency>
 <dependency>
   <groupId>com.github.peichhorn</groupId>
-  <artifactId>lombok-pg-runtime</artifactId>
+  <artifactId>lombok-pg</artifactId>
   <version>0.10.2-SNAPSHOT</version>
+  <classifier>runtime</classifier>
   <scope>runtime</scope>
 </dependency>
 ```
@@ -20,7 +21,7 @@
 
 ```
 <dependency org="com.github.peichhorn" name="lombok-pg" rev="0.10.2-SNAPSHOT" conf="build" />
-<dependency org="com.github.peichhorn" name="lombok-pg-runtime" rev="0.10.2-SNAPSHOT" conf="runtime" />
+<dependency org="com.github.peichhorn" name="lombok-pg" rev="0.10.2-SNAPSHOT-runtime" conf="runtime" />
 ```
 
 ## Repositories:
