@@ -24,6 +24,12 @@
 <dependency org="com.github.peichhorn" name="lombok-pg" rev="0.10.2-SNAPSHOT-runtime" conf="runtime" />
 ```
 
+### Download:
+
+[lombok-pg-0.10.2-SNAPSHOT.jar](https://oss.sonatype.org/content/repositories/snapshots/com/github/peichhorn/lombok-pg/0.10.2-SNAPSHOT/lombok-pg-0.10.2-20111121.093124-4.jar)
+
+[lombok-pg-0.10.2-SNAPSHOT-runtime.jar](https://oss.sonatype.org/content/repositories/snapshots/com/github/peichhorn/lombok-pg/0.10.2-SNAPSHOT/lombok-pg-0.10.2-20111121.093540-5-runtime.jar)
+
 ## Repositories:
 
 Snapshots: `https://oss.sonatype.org/content/repositories/snapshots/`
