@@ -19,7 +19,7 @@ class ExtensionMethodExample {
 
   private void nullCoalescing() {
     String name = null;
-    String value = name.orElse(&quot;John Doe&quot;);
+    String value = name.orElse("John Doe");
   }
 
   private void arrayExtension() {
@@ -28,7 +28,7 @@ class ExtensionMethodExample {
   }
   
   private boolean customExtension(String s) {
-    return s.isOneOf(&quot;foo&quot;, &quot;bar&quot;);
+    return s.isOneOf("foo", "bar");
   }
 }  
 
@@ -55,7 +55,7 @@ class ExtensionMethodExample {
 
   private void nullCoalescing() {
     String name = null;
-    String value = ExtensionMethodExample.Objects.orElse(name, &quot;John Doe&quot;);
+    String value = ExtensionMethodExample.Objects.orElse(name, "John Doe");
   }
 
   private void arrayExtension() {
@@ -64,7 +64,7 @@ class ExtensionMethodExample {
   }
   
   private boolean customExtension(String s) {
-    return ExtensionMethodExample.Objects.isOneOf(s, &quot;foo&quot;, &quot;bar&quot;);
+    return ExtensionMethodExample.Objects.isOneOf(s, "foo", "bar");
   }
 }
 
