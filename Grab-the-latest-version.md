@@ -8,12 +8,19 @@
   <artifactId>lombok-pg</artifactId>
   <version>0.10.2-SNAPSHOT</version>
 </dependency>
+<dependency>
+  <groupId>com.github.peichhorn</groupId>
+  <artifactId>lombok-pg-runtime</artifactId>
+  <version>0.10.2-SNAPSHOT</version>
+  <scope>runtime</scope>
+</dependency>
 ```
 
 ### Ivy:
 
 ```
 <dependency org="com.github.peichhorn" name="lombok-pg" rev="0.10.2-SNAPSHOT" conf="build" />
+<dependency org="com.github.peichhorn" name="lombok-pg-runtime" rev="0.10.2-SNAPSHOT" conf="runtime" />
 ```
 
 ## Repositories:
