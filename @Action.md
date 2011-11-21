@@ -33,7 +33,7 @@ import lombok.Actions.Action1;
 public class Main {
 
   public static void main(final String[] args) {
-    &quot;Hello World&quot;.andThen(println());
+    "Hello World".andThen(println());
   }
 
   @Action
@@ -44,7 +44,7 @@ public class Main {
 
 public class Operations {
 
-  public static &lt;T&gt; void andThen(final T value, final Action1&lt;T&gt; andThen) {
+  public static <T> void andThen(final T value, final Action1<T> andThen) {
     if (value != null) andThen.apply(value);
   }
 }
