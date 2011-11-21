@@ -1,4 +1,4 @@
-## 0.10.2-SNAPSHOT (based on lombok 0.10.3-SNAPSHOT)
+## 0.10.2-SNAPSHOT (based on lombok 0.10.2)
 
 ### Maven:
 
