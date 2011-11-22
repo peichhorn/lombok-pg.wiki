@@ -68,7 +68,7 @@ import java.util.Arrays;
 class ExtensionMethodExample {
 
   private void print(String name) {
-    // if/else statement
+    // ugly if/else statement
     if(name == null)
        System.out.println("John Doe");
     else
@@ -77,12 +77,12 @@ class ExtensionMethodExample {
 
   private void copySort() {
     long[] values = new long[] { 5, 9, 2, 7 };
-    // chaining of static methods
+    // ugly chaining of static methods
     Arrays.sort(Arrays.copyOf(values, 3));
   }
   
   private boolean customExtension(String s) {
-    // chaining of static methods
+    // static method call
     return ExtensionMethodExample.Objects.isOneOf("foo", "bar");
   }
   
