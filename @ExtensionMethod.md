@@ -1,10 +1,8 @@
 # @ExtensionMethod
 
-# - WORK IN PROGRESS - (Initial copy of old documentation)
-
 ## Overview
 
-This annotation allows you to use [extension methods](http://en.wikipedia.org/wiki/Extension_method) in Java.
+An annotation that allows you to use [extension methods](http://en.wikipedia.org/wiki/Extension_method) in Java. Simply annotate a class with it to import static methods of another class and use them as extension methods.
 
 ## Usage
 
@@ -14,29 +12,45 @@ This annotation allows you to use [extension methods](http://en.wikipedia.org/wi
 import lombok.ExtensionMethod;
 import java.util.Arrays;
 
+// here we are importing java.util.Arrays and a custom Objects class (seen below) 
 @ExtensionMethod({Arrays.class, Objects.class})
 class ExtensionMethodExample {
 
-  private void nullCoalescing() {
-    String name = null;
-    String value = name.orElse("John Doe");
+  // example of null coalescence in Java
+  private void print(String name) {
+    // "Joe Doe" if name is null
+    String value = name.orElse("John Doe"); 
+    System.out.println(value); 
   }
 
-  private void arrayExtension() {
+  // example of multiple chained extension methods
+  private void copySort() {
     long[] values = new long[] { 5, 9, 2, 7 };
+
+    // use Array static methods as extension methods
     values.copyOf(3).sort();
   }
   
+  // example of how to write your own extension methods
   private boolean customExtension(String s) {
     return s.isOneOf("foo", "bar");
   }
 }  
 
+// This is an example of class you would provide.
+// You must use static methods and the type of the first argument determines 
+// which objects these methods can be applied to. If you use object, the
+// method would appear in code completion for all reference objects.
 class Objects {
-  public static boolean isOneOf(Object object, Object... possibleValues) {
-    if (possibleValues != null) for (Object possibleValue : possibleValues) {
-      if (object.equals(possibleValue)) return true;
-    }
+
+  // returns true if one of the possible values 
+  public static boolean isOneOf(Object object, Object[] values) {
+    if (values != null) 
+      for (Object value : values) 
+         if (object.equals(value))
+            return true;
+    
+    // not found in values array
     return false;
   }
 
@@ -53,22 +67,28 @@ import java.util.Arrays;
 
 class ExtensionMethodExample {
 
-  private void nullCoalescing() {
-    String name = null;
-    String value = ExtensionMethodExample.Objects.orElse(name, "John Doe");
+  private void print(String name) {
+    // if/else statement
+    if(name == null)
+       System.out.println("John Doe");
+    else
+       System.out.println(name);
   }
 
-  private void arrayExtension() {
+  private void copySort() {
     long[] values = new long[] { 5, 9, 2, 7 };
+    // chaining of static methods
     Arrays.sort(Arrays.copyOf(values, 3));
   }
   
   private boolean customExtension(String s) {
-    return ExtensionMethodExample.Objects.isOneOf(s, "foo", "bar");
+    // chaining of static methods
+    return ExtensionMethodExample.Objects.isOneOf("foo", "bar");
   }
+  
 }
 
 class Objects {
-  // not changed
+  // remains unchanged, as above
 }
 ```
