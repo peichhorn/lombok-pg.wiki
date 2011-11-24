@@ -10,7 +10,7 @@ This annotation allows you to create a [builder pattern](http://en.wikipedia.org
 
 ### With Lombok
 
-```
+``` java
 import lombok.Builder;
 
 import java.util.List;
@@ -41,7 +41,7 @@ class BuilderExample {
 
 ### Vanilla Java
 
-```
+``` java
 import java.util.List;
  
 class BuilderExample {
