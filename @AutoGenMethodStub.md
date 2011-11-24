@@ -11,7 +11,7 @@ If you prefer an `java.lang.UnsupportedOperationException` being thrown rather t
 
 ### With Lombok
 
-```
+``` java
 import lombok.AutoGenMethodStub;
 
 import java.awt.event.MouseEvent;
@@ -34,7 +34,7 @@ class AutoGenMethodStubThrowExceptionExample implements MouseListener {
 
 ### Vanilla Java
 
-```
+``` java
 import java.awt.event.MouseEvent;
 import java.awt.event.MouseListener;
 
