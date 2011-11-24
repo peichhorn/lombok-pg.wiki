@@ -8,7 +8,7 @@ An annotation that allows you to use [extension methods](http://en.wikipedia.org
 
 ### With Lombok
 
-```
+``` java
 import lombok.ExtensionMethod;
 import java.util.Arrays;
 
@@ -62,7 +62,7 @@ class Objects {
 
 ### Vanilla Java
 
-```
+``` java
 import java.util.Arrays;
 
 class ExtensionMethodExample {
