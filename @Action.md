@@ -6,7 +6,7 @@
 
 Encapsulates a method that does not return a value, so its signature looks like this: 
 
-```
+``` java
 public void methodName(T1 t1, T2 t2, ..., Tn tn) 
 ```
 
@@ -24,7 +24,7 @@ Template Example: [lombok.Actions (source)](https://raw.github.com/peichhorn/lom
 
 ### With Lombok
 
-```
+``` java
 import lombok.ExtensionMethod;
 import lombok.Action;
 import lombok.Actions.Action1;
@@ -52,7 +52,7 @@ public class Operations {
 
 ### Vanilla Java
 
-```
+``` java
 import lombok.Actions.Action1;
 
 public class Main {
