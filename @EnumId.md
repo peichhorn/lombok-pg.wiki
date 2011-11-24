@@ -10,7 +10,7 @@ There are situations where `enum.valueOf()` just isn't enough, where you need ot
 
 ### With Lombok
 
-```
+``` java
 import lombok.EnumId;
 import lombok.RequiredArgsConstructor;
 import lombok.Getter;
@@ -32,7 +32,7 @@ public class EnumIdExample {
 
 ### Vanilla Java
 
-```
+``` java
 class EnumIdExample {
   public enum Status {
     WAITING(0),
