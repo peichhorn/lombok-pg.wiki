@@ -8,7 +8,7 @@
 
 ### With Lombok
 
-```
+``` java
 import lombok.AccessLevel;
 import lombok.Await;
 import lombok.Getter;
@@ -31,7 +31,7 @@ class ConditionExample {
 
 ### Vanilla Java
 
-```
+``` java
 class ConditionExample {
   private volatile boolean paused;
   private final java.util.concurrent.locks.Lock $canResumeLock = new java.util.concurrent.locks.ReentrantLock();
