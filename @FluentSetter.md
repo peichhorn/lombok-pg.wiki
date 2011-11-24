@@ -8,7 +8,7 @@
 
 ### With Lombok
 
-```
+``` java
 import lombok.FluentSetter;
 
 public class FluentSetterExample<T> {
@@ -19,7 +19,7 @@ public class FluentSetterExample<T> {
 
 ### Vanilla Java
 
-```
+``` java
 public class FluentSetterExample<T> {
   private String s;
   
