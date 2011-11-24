@@ -8,7 +8,7 @@
 
 ### With Lombok
 
-```
+``` java
 import lombok.AccessLevel;
 import lombok.BoundPropertySupport;
 import lombok.BoundSetter;
@@ -25,7 +25,7 @@ class BoundPropertySupportExample {
 
 ### Vanilla Java
 
-```
+``` java
 class BoundPropertySupportExample {
   private final java.beans.PropertyChangeSupport propertySupport = new java.beans.PropertyChangeSupport(this);
 
