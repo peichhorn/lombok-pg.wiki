@@ -10,7 +10,7 @@ This annotation allows for a class to be automatically wrapped as an anonymous c
 
 ### With Lombok
 
-```
+``` java
 import lombok.ExtensionMethod;
 import lombok.Function;
 import java.util.Arrays;
@@ -62,7 +62,7 @@ public class Operations {
 
 ### Vanilla Java
 
-```
+``` java
 import java.util.Arrays;
 import lombok.Functions.Function1;
 
