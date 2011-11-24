@@ -8,7 +8,7 @@
 
 ### With Lombok
 
-```
+``` java
 import lombok.DoPrivileged;
 
 import java.io.File;
@@ -34,7 +34,7 @@ public class DoPrivilegedExample extends JFrame {
 
 ### Vanilla Java
 
-```
+``` java
 import java.io.File;
 
 import javax.swing.JFileChooser;
