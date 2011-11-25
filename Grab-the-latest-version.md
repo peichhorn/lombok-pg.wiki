@@ -2,7 +2,7 @@
 
 ### Maven:
 
-```
+```xml
 <dependency>
   <groupId>com.github.peichhorn</groupId>
   <artifactId>lombok-pg</artifactId>
@@ -19,16 +19,18 @@
 
 ### Ivy:
 
-```
-<dependency org="com.github.peichhorn" name="lombok-pg" rev="0.10.4-SNAPSHOT" conf="build" />
-<dependency org="com.github.peichhorn" name="lombok-pg" rev="0.10.4-SNAPSHOT-runtime" conf="runtime" />
+```xml
+<dependency org="com.github.peichhorn" name="lombok-pg" rev="0.10.4-SNAPSHOT">
+  <artifact name="lombok-pg" conf="default" />
+  <artifact name="lombok-pg" conf="runtime" m:classifier="runtime" />
+</dependency>
 ```
 
 ### Download:
 
-[lombok-pg-0.10.4-SNAPSHOT.jar](https://oss.sonatype.org/content/repositories/snapshots/com/github/peichhorn/lombok-pg/0.10.4-SNAPSHOT/lombok-pg-0.10.4-20111123.113357-1.jar)
+[lombok-pg-0.10.4-SNAPSHOT.jar](https://oss.sonatype.org/content/repositories/snapshots/com/github/peichhorn/lombok-pg/0.10.4-SNAPSHOT/lombok-pg-0.10.4-SNAPSHOT.jar)
 
-[lombok-pg-0.10.4-SNAPSHOT-runtime.jar](https://oss.sonatype.org/content/repositories/snapshots/com/github/peichhorn/lombok-pg/0.10.4-SNAPSHOT/lombok-pg-0.10.4-20111123.113700-2-runtime.jar)
+[lombok-pg-0.10.4-SNAPSHOT-runtime.jar](https://oss.sonatype.org/content/repositories/snapshots/com/github/peichhorn/lombok-pg/0.10.4-SNAPSHOT/lombok-pg-0.10.4-SNAPSHOT-runtime.jar)
 
 ## Repositories:
 
