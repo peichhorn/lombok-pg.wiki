@@ -26,7 +26,7 @@
 </dependency>
 ```
 
-Make sure your resolver uses this pattern `[organisation]/[module]/[revision]/[artifact]-[revision](-[classifier]).[ext]` to resolve SNAPSHOT-Releases.
+Make sure your resolver uses this pattern to resolve SNAPSHOT-Releases: `[organisation]/[module]/[revision]/[artifact]-[revision](-[classifier]).[ext]` 
 
 Example: [ivy.xml](https://raw.github.com/peichhorn/tinybinding/master/buildScripts/ivy.xml), [ivysettings.xml](https://raw.github.com/peichhorn/tinybinding/master/buildScripts/ivysettings.xml)
 
