@@ -26,7 +26,7 @@
 </dependency>
 ```
 
-Make sure your resolver uses this pattern to resolve SNAPSHOT-Releases:
+Make sure your resolver uses this pattern to function with SNAPSHOT-Releases:
 
 ```
 [organisation]/[module]/[revision]/[artifact]-[revision](-[classifier]).[ext]
