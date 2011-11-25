@@ -26,6 +26,8 @@
 </dependency>
 ```
 
+Make sure your resolver uses this pattern `[organisation]/[module]/[revision]/[artifact]-[revision](-[classifier]).[ext]` to resolve SNAPSHOT-Releases.
+
 ### Download:
 
 [lombok-pg-0.10.4-SNAPSHOT.jar](https://oss.sonatype.org/content/repositories/snapshots/com/github/peichhorn/lombok-pg/0.10.4-SNAPSHOT/lombok-pg-0.10.4-SNAPSHOT.jar)
