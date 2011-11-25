@@ -28,6 +28,8 @@
 
 Make sure your resolver uses this pattern `[organisation]/[module]/[revision]/[artifact]-[revision](-[classifier]).[ext]` to resolve SNAPSHOT-Releases.
 
+Example: [ivy.xml](https://raw.github.com/peichhorn/tinybinding/master/buildScripts/ivy.xml), [ivysettings.xml](https://raw.github.com/peichhorn/tinybinding/master/buildScripts/ivysettings.xml)
+
 ### Download:
 
 [lombok-pg-0.10.4-SNAPSHOT.jar](https://oss.sonatype.org/content/repositories/snapshots/com/github/peichhorn/lombok-pg/0.10.4-SNAPSHOT/lombok-pg-0.10.4-SNAPSHOT.jar)
