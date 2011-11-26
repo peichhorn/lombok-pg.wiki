@@ -20,7 +20,7 @@
 ### Ivy:
 
 ```xml
-<dependency org="com.github.peichhorn" name="lombok-pg" rev="0.10.4-SNAPSHOT">
+<dependency org="com.github.peichhorn" name="lombok-pg" rev="0.10.4">
   <artifact name="lombok-pg" conf="default" />
   <artifact name="lombok-pg" conf="runtime" m:classifier="runtime" />
 </dependency>
