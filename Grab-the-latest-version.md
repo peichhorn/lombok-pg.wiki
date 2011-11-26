@@ -26,12 +26,6 @@
 </dependency>
 ```
 
-Make sure your resolver uses this pattern to function with SNAPSHOT-Releases:
-
-```
-[organisation]/[module]/[revision]/[artifact]-[revision](-[classifier]).[ext]
-```
-
 Example: [ivy.xml](https://raw.github.com/peichhorn/tinybinding/master/buildScripts/ivy.xml), [ivysettings.xml](https://raw.github.com/peichhorn/tinybinding/master/buildScripts/ivysettings.xml)
 
 ### Download:
@@ -42,9 +36,14 @@ Example: [ivy.xml](https://raw.github.com/peichhorn/tinybinding/master/buildScri
 
 ## Repositories:
 
-Snapshots: `https://oss.sonatype.org/content/repositories/snapshots/`
+**Snapshots**: `https://oss.sonatype.org/content/repositories/snapshots/`
 
-Releases: `https://oss.sonatype.org/content/repositories/releases/` (and Maven Central after sync)
+**Releases**: `https://oss.sonatype.org/content/repositories/releases/` (and Maven Central after sync)
+
+To resolve a SNAPSHOT with Ivy use this repository pattern:
+```
+[organisation]/[module]/[revision]/[artifact]-[revision](-[classifier]).[ext]
+```
 
 ## Older releases:
 [lombok-pg 0.10.0 (based on lombok 0.10.0)](http://cloud.github.com/downloads/peichhorn/lombok-pg/lombok-pg-0.10.0.jar)
