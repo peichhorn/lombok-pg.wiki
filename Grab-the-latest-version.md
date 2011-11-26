@@ -1,4 +1,4 @@
-## 0.10.4-SNAPSHOT (based on lombok 0.10.4)
+## 0.10.4 (based on lombok 0.10.4)
 
 ### Maven:
 
@@ -6,12 +6,12 @@
 <dependency>
   <groupId>com.github.peichhorn</groupId>
   <artifactId>lombok-pg</artifactId>
-  <version>0.10.4-SNAPSHOT</version>
+  <version>0.10.4</version>
 </dependency>
 <dependency>
   <groupId>com.github.peichhorn</groupId>
   <artifactId>lombok-pg</artifactId>
-  <version>0.10.4-SNAPSHOT</version>
+  <version>0.10.4</version>
   <classifier>runtime</classifier>
   <scope>runtime</scope>
 </dependency>
@@ -36,9 +36,9 @@ Example: [ivy.xml](https://raw.github.com/peichhorn/tinybinding/master/buildScri
 
 ### Download:
 
-[lombok-pg-0.10.4-SNAPSHOT.jar](https://oss.sonatype.org/content/repositories/snapshots/com/github/peichhorn/lombok-pg/0.10.4-SNAPSHOT/lombok-pg-0.10.4-SNAPSHOT.jar)
+[lombok-pg-0.10.4.jar](https://oss.sonatype.org/content/repositories/releases/com/github/peichhorn/lombok-pg/0.10.4/lombok-pg-0.10.4.jar)
 
-[lombok-pg-0.10.4-SNAPSHOT-runtime.jar](https://oss.sonatype.org/content/repositories/snapshots/com/github/peichhorn/lombok-pg/0.10.4-SNAPSHOT/lombok-pg-0.10.4-SNAPSHOT-runtime.jar)
+[lombok-pg-0.10.4-runtime.jar](https://oss.sonatype.org/content/repositories/releases/com/github/peichhorn/lombok-pg/0.10.4/lombok-pg-0.10.4-runtime.jar)
 
 ## Repositories:
 
