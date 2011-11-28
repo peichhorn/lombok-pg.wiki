@@ -36,9 +36,9 @@ Example: [ivy.xml](https://raw.github.com/peichhorn/tinybinding/master/buildScri
 
 ## Repositories:
 
-**Snapshots**: `https://oss.sonatype.org/content/repositories/snapshots/`
+**Releases**: Available on Maven Central
 
-**Releases**: `https://oss.sonatype.org/content/repositories/releases/` (and Maven Central after sync)
+**Snapshots**: `https://oss.sonatype.org/content/repositories/snapshots/`
 
 To resolve a SNAPSHOT with Ivy use this repository pattern:
 ```
