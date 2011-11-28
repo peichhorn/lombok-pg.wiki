@@ -40,7 +40,7 @@ Example: [ivy.xml](https://raw.github.com/peichhorn/tinybinding/master/buildScri
 
 **Snapshots**: `https://oss.sonatype.org/content/repositories/snapshots/`
 
-To resolve a SNAPSHOT with Ivy use this repository pattern:
+To resolve a SNAPSHOT with Ivy, use this repository pattern:
 ```
 [organisation]/[module]/[revision]/[artifact]-[revision](-[classifier]).[ext]
 ```
