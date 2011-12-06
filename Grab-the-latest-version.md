@@ -1,4 +1,5 @@
 ## 0.10.4 (based on lombok 0.10.4)
+Or try the latest snapshot release: 0.10.5-SNAPSHOT (based on lombok HEAD)
 
 ### Maven:
 
