@@ -5,4 +5,5 @@ Welcome to the lombok-pg documentation. This documentation is a work in progress
 ## Getting Started
 
 [[Grab the latest version | Grab the latest version]]
+
 [[Prepare lombok | Prepare lombok]]
