@@ -81,4 +81,4 @@ If you want to avoid having a runtime dependency to lombok-pg or just want to de
 
 Template Example: [lombok.Actions (source)](https://raw.github.com/peichhorn/lombok-pg/master/src/core/lombok/Actions.java)
 
-Being able to specify a template class also allows you to use `@Action` with other libraries such as commons-collections `@Action(template=Closure.class)`.
+Being able to specify a template class also allows you to use `@Action` with other libraries such as commons-collections `@Action(template=org.apache.commons.collections.Closure.class)`.
