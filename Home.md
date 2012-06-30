@@ -33,7 +33,7 @@ lombok-pg is a collection of extensions to [lombok](http://projectlombok.org/ind
 
 #### Interfaces:
 
-- `Application` and `JVMAgent` [[info | Entrypoint]]
+- `Application` and `JVMAgent` [[info | Application JVMAgent]]
 
 #### Methods:
 
