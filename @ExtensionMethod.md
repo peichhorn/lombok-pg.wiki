@@ -4,7 +4,7 @@
 
 An annotation that allows you to use [extension methods](http://en.wikipedia.org/wiki/Extension_method) in Java. Simply annotate a class with it to import static methods of another class and use them as extension methods.
 
-## Usage
+## Example
 
 ### With Lombok
 
@@ -92,3 +92,20 @@ class Objects {
   // remains unchanged, as above
 }
 ```
+
+## Behind the Scenes
+
+(Documentation pending)
+
+TODO:
+- explain how we find extension methods
+- explain that we have a working Content-Assist for this feature in eclipse (key selling point)
+
+## Configuration
+
+(Documentation pending)
+
+TODO:
+- explain parameter `suppressBaseMethods`
+
+***
