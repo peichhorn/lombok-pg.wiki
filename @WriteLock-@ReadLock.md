@@ -42,7 +42,6 @@ class LockPlain {
   private final java.util.concurrent.locks.ReadWriteLock dictionaryLock = new java.util.concurrent.locks.ReentrantReadWriteLock();
   private Map<String, String> dictionary = new HashMap<String, String>();
 
-  @java.lang.SuppressWarnings("all")
   public void put(final String key, final String value) {
     if (key == null) {
       throw new java.lang.NullPointerException(java.lang.String.format("The validated object '%s' (argument #%s) is null", "key", 1));
@@ -58,7 +57,6 @@ class LockPlain {
     }
   }
 
-  @java.lang.SuppressWarnings("all")
   public String get(final String key) {
     if (key == null) {
       throw new java.lang.NullPointerException(java.lang.String.format("The validated object '%s' (argument #%s) is null", "key", 1));
