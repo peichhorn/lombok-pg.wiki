@@ -1,136 +1,102 @@
 # @Builder/@Builder.Extension
 
-# - WORK IN PROGRESS - (Initial copy of old documentation)
-
 ## Overview
 
 This annotation allows you to create a [builder pattern](http://en.wikipedia.org/wiki/Builder_pattern) for initializing your class. Just specify the prefix for the classes (e.g. 'with', or 'and', etc.) and lombok will create the required methods for you.
 
-## Usage
+## Example
 
 ### With Lombok
 
 ``` java
 import lombok.Builder;
 
-import java.util.List;
-
-@Builder(prefix="with", callMethods="save")
-class BuilderExample {
-  private final String text;
-  private final int id;
-  private String optionalVal1 = "default";
-  private List<Long> optionalVal2;
-  
-  public boolean save() throws IOException {
-    // do something
-  }
-  
-  @Builder.Extension
-  private void withIdAndText(String id, String text) {
-    this.id = Integer.valueOf(id);
-    this.text = text;
-  }
-  
-  @Builder.Extension
-  private void withOptionalVal1(Class<?> clazz) {
-    this.optionalVal1 = clazz.getSimpleName();
-  }
+@Builder
+public class Person {
+  private final String name;
+  private final String firstname;
+  private int age;
 }
+
 ```
 
 ### Vanilla Java
 
 ``` java
-import java.util.List;
- 
-class BuilderExample {
-  private final String text;
-  private final int id;
-  private String optionalVal1;
-  private List<Long> optionalVal2;
-  
-  public boolean save() throws IOException {
-    // do something
+public class Person {
+  private final String name;
+  private final String firstname;
+  private int age;
+
+  private Person(Person.$Builder builder) {
+    this.name = builder.name;
+    this.firstname = builder.firstname;
+    this.age = builder.age;
   }
 
-  private BuilderExample(final $Builder builder) {
-    this.text = builder.text;
-    this.id = builder.id;
-    this.optionalVal1 = builder.optionalVal1;
-    this.optionalVal2 = builder.optionalVal2;
+  public static Person.NameDef person() {
+    return new Person.$Builder();
+  } 
+
+  private static class $Builder implements Person.NameDef, Person.FirstnameDef, Person.OptionalDef {
+  private String name;
+    private String firstname;
+    private int age;
+
+    public Person.FirstnameDef name(String name) {
+      this.name = name;
+      return this;
+    }
+
+    public Person.OptionalDef firstname(String firstname) {
+      this.firstname = firstname;
+      return this;
+    }
+
+    public Person.OptionalDef age(int age) {
+      this.age = age;
+      return this;
+    }
+
+    public Person build() {
+      return new Person(this);
+    }
   }
 
-  public static $TextDef builderExample() {
-    return new $Builder();
+  public static abstract interface FirstnameDef {
+    public abstract Person.OptionalDef firstname(String paramString);
   }
-  
-  public static interface $TextDef {
-    $IdDef withText(final String arg0);
-    
-    $OptionalDef withIdAndText(String id, String text);
+
+  public static abstract interface NameDef {
+    public abstract Person.FirstnameDef name(String paramString);
   }
-  
-  public static interface $IdDef {
-    $OptionalDef withId(final int arg0);
-  }
-  
-  public static interface $OptionalDef {
-    $OptionalDef withOptionalVal1(final String arg0);
-    
-    $OptionalDef withOptionalVal2(final List<Long> arg0);
-    
-    BuilderExample build();
-    
-    public boolean save() throws IOException;
-    
-    $OptionalDef withOptionalVal1(Class<?> clazz);
-  }
-  
-  private static class $Builder implements $TextDef, $IdDef, $OptionalDef {
-    private String text;
-    private int id;
-    private String optionalVal1 = "default";
-    private List<Long> optionalVal2;
-    
-    public $IdDef withText(final String arg0) {
-      this.text = arg0;
-      return this;
-    }
-    
-    public $OptionalDef withIdAndText(String id, String text) {
-      this.id = Integer.valueOf(id);
-      this.text = text;
-      return this;
-    }
-    
-    public $OptionalDef withId(final int arg0) {
-      this.id = arg0;
-      return this;
-    }
-    
-    public $OptionalDef withOptionalVal1(final String arg0) {
-      this.optionalVal1 = arg0;
-      return this;
-    }
-    
-    public $OptionalDef withOptionalVal2(final List<Long> arg0) {
-      this.optionalVal2 = arg0;
-      return this;
-    }
-    
-    public BuilderExample build() {
-      return new BuilderExample(this);
-    }
-    
-    public boolean save() throws IOException {
-      return build().save();
-    }
-    
-    public $OptionalDef withOptionalVal1(Class<?> clazz) {
-      this.optionalVal1 = clazz.getSimpleName();
-      return this;
-    }
+
+  public static abstract interface OptionalDef {
+    public abstract OptionalDef age(int paramInt);
+
+    public abstract Person build();
   }
 }
 ```
+
+## Behind the Scenes
+
+(Documentation pending)
+
+TODO:
+- explain the interface mechanism
+- explain the default value mechanism
+- explain the special treatment of map and collection fields
+
+## Configuration
+
+(Documentation pending)
+
+TODO:
+- explain `@Builder.Extension`
+- explain parameter `convenientMethods`
+- explain parameter `exclude`
+- explain parameter `prefix`
+- explain parameter `callMethods`
+
+***
