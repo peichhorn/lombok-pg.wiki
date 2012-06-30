@@ -45,10 +45,10 @@ class LockPlain {
   @java.lang.SuppressWarnings("all")
   public void put(final String key, final String value) {
     if (key == null) {
-      throw new java.lang.NullPointerException(java.lang.String.format("The validated object \'%s\' (argument #%s) is null", "key", 1));
+      throw new java.lang.NullPointerException(java.lang.String.format("The validated object '%s' (argument #%s) is null", "key", 1));
     }
     if (key.isEmpty()) {
-      throw new java.lang.IllegalArgumentException(java.lang.String.format("The validated object \'%s\' (argument #%s) is empty", "key", 1));
+      throw new java.lang.IllegalArgumentException(java.lang.String.format("The validated object '%s' (argument #%s) is empty", "key", 1));
     }
     this.dictionaryLock.writeLock().lock();
     try {
@@ -61,10 +61,10 @@ class LockPlain {
   @java.lang.SuppressWarnings("all")
   public String get(final String key) {
     if (key == null) {
-      throw new java.lang.NullPointerException(java.lang.String.format("The validated object \'%s\' (argument #%s) is null", "key", 1));
+      throw new java.lang.NullPointerException(java.lang.String.format("The validated object '%s' (argument #%s) is null", "key", 1));
     }
     if (key.isEmpty()) {
-      throw new java.lang.IllegalArgumentException(java.lang.String.format("The validated object \'%s\' (argument #%s) is empty", "key", 1));
+      throw new java.lang.IllegalArgumentException(java.lang.String.format("The validated object '%s' (argument #%s) is empty", "key", 1));
     }
     this.dictionaryLock.readLock().lock();
     try {
