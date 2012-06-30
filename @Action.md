@@ -70,6 +70,9 @@ public class Operations {
 
 By default `@Action` uses `lombok.Actions` as template class. This means you need some lombok-pg classes at runtime. These runtime dependencies are located in lombok-pgs runtime artefact called `lombok-pg-runtime.jar`.
 As a benefit of using `lombok.Actions` you get type information for free, which is accessible via getter methods such as: `Class<?> getParameterType1() ... Class<?> getParameterTypeN()` on the action objects.
+
+## Configuration
+
 If you want to avoid having a runtime dependency to lombok-pg or just want to define you own template, use `@Action(template=MyActionTemplate.class)` and make sure that MyActionTemplate satisfies the following conditions:
 
 * The template class and any accessible (meaning public static) inner class qualifies as a possible template if they are abstract classes or interfaces that have only one abstract public method.
@@ -77,7 +80,5 @@ If you want to avoid having a runtime dependency to lombok-pg or just want to de
 * A template class must not define multiple templates for the same argument count.
 
 Template Example: [lombok.Actions (source)](https://raw.github.com/peichhorn/lombok-pg/master/src/core/lombok/Actions.java)
-
-## Configuration
 
 Being able to specify a template class also allows you to use `@Action` with other libraries such as commons-collections `@Action(template=Closure.class)`.
