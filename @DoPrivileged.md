@@ -1,10 +1,8 @@
 # @DoPrivileged
 
-# - WORK IN PROGRESS - (Initial copy of old documentation)
+(Documentation pending)
 
-## Overview
-
-## Usage
+## Example
 
 ### With Lombok
 
@@ -58,3 +56,12 @@ public class DoPrivilegedExample extends JFrame {
   }
 }
 ```
+## Behind the Scenes
+
+(Documentation pending)
+
+## Configuration
+
+Nothing to configure yet.
+
+***
