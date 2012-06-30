@@ -94,7 +94,9 @@ public class Main {
 }
 
 public class Operations {
-  // same as above, see also Yield.yield() - https://github.com/peichhorn/lombok-pg/wiki/%40Yield
+  // same as above
+  // see also Yield.yield() - https://github.com/peichhorn/lombok-pg/wiki/Yield
+  // see also @ExtensionMethod - https://github.com/peichhorn/lombok-pg/wiki/%40ExtensionMethod
 }
 ```
 
