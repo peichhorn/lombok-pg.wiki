@@ -79,7 +79,7 @@ class AutoGenMethodStubExample implements MouseListener {
   public void mouseExited(MouseEvent e) {
     // defined
   }
-  ...
+  //...
   public void mouseClicked(java.awt.event.MouseEvent arg1) {
     throw new java.lang.UnsupportedOperationException("This method is not implemented yet.");
   }
