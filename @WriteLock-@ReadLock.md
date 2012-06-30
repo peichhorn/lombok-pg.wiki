@@ -49,6 +49,9 @@ class LockPlain {
     if (key.isEmpty()) {
       throw new java.lang.IllegalArgumentException(java.lang.String.format("The validated object '%s' (argument #%s) is empty", "key", 1));
     }
+    if (value == null) {
+      throw new java.lang.NullPointerException(java.lang.String.format("The validated object '%s' (argument #%s) is null", "value", 2));
+    }
     this.dictionaryLock.writeLock().lock();
     try {
       dictionary.put(key, value);
