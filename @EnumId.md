@@ -1,12 +1,10 @@
 # @EnumId
 
-# - WORK IN PROGRESS - (Initial copy of old documentation)
-
 ## Overview
 
-There are situations where `enum.valueOf()` just isn't enough, where you need other fields to be indentifier for all the different enum values. Doing that usually involved a fair amount of boilerplate. Now it's just one simple annotation.
+There are situations where `enum.valueOf()` just isn't enough, where you need other fields to be identifier for all the different enum values. Doing that usually involved a fair amount of boilerplate. Now it's just one simple annotation.
 
-## Usage
+## Example
 
 ### With Lombok
 
@@ -61,8 +59,18 @@ class EnumIdExample {
       if ($CODE_LOOKUP.containsKey(code)) {
         return $CODE_LOOKUP.get(code);
       }
-      throw new java.lang.IllegalArgumentException(java.lang.String.format("Enumeration 'Status' has no value '%s'", code));
+      throw new java.lang.IllegalArgumentException(java.lang.String.format("Enumeration 'Status' has no value for 'code = %s'", code));
     }
   }
 }
 ```
+
+## Behind the Scenes
+
+This annotation instructs lombok to create a lookup hash-map and a `findByFIELD_NAME()` method.
+
+## Configuration
+
+Nothing to configure yet.
+
+***
