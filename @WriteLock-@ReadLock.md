@@ -36,7 +36,7 @@ public class LockExample {
 import java.util.Map;
 import java.util.HashMap;
 
-class LockPlain {
+class LockExample {
   private final java.util.concurrent.locks.ReadWriteLock dictionaryLock = new java.util.concurrent.locks.ReentrantReadWriteLock();
   private Map<String, String> dictionary = new HashMap<String, String>();
 
