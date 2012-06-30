@@ -1,10 +1,10 @@
 # @FluentSetter
 
-# - WORK IN PROGRESS - (Initial copy of old documentation)
-
 ## Overview
 
-## Usage
+(Documentation pending)
+
+## Example
 
 ### With Lombok
 
@@ -13,7 +13,7 @@ import lombok.FluentSetter;
 
 public class FluentSetterExample<T> {
   @FluentSetter
-  private String s;
+  private T value;
 }
 ```
 
@@ -21,11 +21,21 @@ public class FluentSetterExample<T> {
 
 ``` java
 public class FluentSetterExample<T> {
-  private String s;
+  private T value;
   
-  public FluentSetterExample<T> s(final String s) {
-    this.s = s;
+  public FluentSetterExample<T> s(final T value) {
+    this.value = value;
     return this;
   }
 }
 ```
+
+## Behind the Scenes
+
+(Documentation pending)
+
+## Configuration
+
+Nothing to configure yet.
+
+***
