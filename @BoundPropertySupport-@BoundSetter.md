@@ -1,10 +1,10 @@
 # @BoundPropertySupport/@BoundSetter
 
-# - WORK IN PROGRESS - (Initial copy of old documentation)
-
 ## Overview
 
-## Usage
+(Documentation pending)
+
+## Example
 
 ### With Lombok
 
@@ -80,3 +80,13 @@ class BoundPropertySupportExample {
   }
 }
 ```
+
+## Behind the Scenes
+
+(Documentation pending)
+
+## Configuration
+
+Nothing to configure yet.
+
+***
