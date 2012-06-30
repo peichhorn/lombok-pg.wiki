@@ -1,12 +1,10 @@
 # @Action
 
-# - WORK IN PROGRESS - (Initial copy of old documentation)
-
 ## Overview
 
 Encapsulates a method that does not return a value, so its signature looks like this: 
 
-``` java
+```java
 public void methodName(T1 t1, T2 t2, ..., Tn tn) 
 ```
 
@@ -52,7 +50,7 @@ public class Operations {
 
 ### Vanilla Java
 
-``` java
+```java
 import lombok.Actions.Action1;
 
 public class Main {
@@ -78,6 +76,10 @@ public class Operations {
 }
 ```
 
-## Small print
+## Behind the Scenes
 
-Being able to specifing a template class also allows you to use `@Action` with other libraries such as commons-collections `@Action(template=Closure.class)`.
+(Documentation pending)
+
+## Configuration
+
+Being able to specify a template class also allows you to use `@Action` with other libraries such as commons-collections `@Action(template=Closure.class)`.
