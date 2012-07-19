@@ -4,16 +4,17 @@
 
 (Documentation pending)
 
+As of 0.11.2 it is not longer necessary to use `@BoundPropertySupport`, since `@BoundSetter` works on its own.
+In fact `@BoundPropertySupport` is deprecated as of 0.11.2 and may be removed in the future.
+
 ## Example
 
 ### With Lombok
 
 ``` java
 import lombok.AccessLevel;
-import lombok.BoundPropertySupport;
 import lombok.BoundSetter;
 
-@BoundPropertySupport
 class BoundPropertySupportExample {
   @BoundSetter int i;
   @BoundSetter(AccessLevel.PUBLIC) String s;
@@ -87,6 +88,26 @@ class BoundPropertySupportExample {
 
 ## Configuration
 
-Nothing to configure yet.
+If you need to be able to veto against property changes, you may want to use `@BoundSetter(vetoable = true)` or `@BoundSetter(throwVetoException = true)`. Their use result in the following setters:
+
+``` java
+  public void setName(final String name) {
+    final String $old = this.name;
+    try {
+      getVetoableChangeSupport().fireVetoableChange(PROP_NAME, $old, name);
+    } catch (final java.beans.PropertyVetoException $e) {
+      return;
+    }
+    this.name = name;
+    getPropertyChangeSupport().firePropertyChange(PROP_NAME, $old, name);
+  }
+  
+  public void setSurname(final String surname) throws java.beans.PropertyVetoException {
+    final String $old = this.surname;
+    getVetoableChangeSupport().fireVetoableChange(PROP_SURNAME, $old, surname);
+    this.surname = surname;
+    getPropertyChangeSupport().firePropertyChange(PROP_SURNAME, $old, surname);
+  }
+```
 
 ***
