@@ -35,7 +35,7 @@ public class Main {
 public class Extensions {
 
   public static <T> Iterable<T> filter(final Iterable<T> list, final Predicate1<T> filter) {
-    for (T element : list) if (filter.apply(element)) yield(element);
+    for (T element : list) if (filter.evaluate(element)) yield(element);
   }
 }
 ```
