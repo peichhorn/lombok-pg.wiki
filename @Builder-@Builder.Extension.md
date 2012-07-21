@@ -98,5 +98,6 @@ TODO:
 - explain parameter `exclude`
 - explain parameter `prefix`
 - explain parameter `callMethods`
+- explain parameter `allowReset`
 
 ***
