@@ -46,7 +46,8 @@ To resolve a SNAPSHOT with Ivy, use this repository pattern:
 ```
 
 ## Older releases:
-[lombok-pg 0.11.2 (based on lombok 0.11.2) - please don't use this versions with eclipse](https://oss.sonatype.org/content/repositories/releases/com/github/peichhorn/lombok-pg/0.11.2/lombok-pg-0.11.2.jar)
+[lombok-pg 0.11.2 (based on lombok 0.11.2)](https://oss.sonatype.org/content/repositories/releases/com/github/peichhorn/lombok-pg/0.11.2/lombok-pg-0.11.2.jar) - please don't use this versions with eclipse, since it has a major memleak
+
 [lombok-pg 0.11.0 (based on lombok 0.11.0)](https://oss.sonatype.org/content/repositories/releases/com/github/peichhorn/lombok-pg/0.11.0/lombok-pg-0.11.0.jar)
 
 [lombok-pg 0.10.4 (based on lombok 0.10.4)](https://oss.sonatype.org/content/repositories/releases/com/github/peichhorn/lombok-pg/0.10.4/lombok-pg-0.10.4.jar)
