@@ -30,6 +30,7 @@ lombok-pg is a collection of extensions to [lombok](http://projectlombok.org/ind
 - `@SwingInvokeLater` and `@SwingInvokeAndWait` [[info | @SwingInvokeLater @SwingInvokeAndWait]]
 - `@Validate.NotEmpty`, `@Validate.NotNull` and `@Validate.With` [[info | @Validate]]
 - `@VisibleForTesting` [[info | @VisibleForTesting]]
+- `@Warning` [[info | @Warning]]
 
 #### Interfaces:
 
