@@ -83,7 +83,8 @@ class ExtensionMethodExample {
   
   private boolean customExtension(String s) {
     // static method call
-    return ExtensionMethodExample.Objects.isOneOf("foo", "bar");
+    Object[] values = {"foo", "bar"};
+    return ExtensionMethodExample.Objects.isOneOf(s, values);
   }
   
 }
